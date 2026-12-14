@@ -1,0 +1,7 @@
+interface:
+  display_name: "Remember chat"
+  short_description: "Append where we stopped to chat-memory.md"
+  default_prompt: "Use $remember to append where we stopped to chat-memory.md."
+
+policy:
+  allow_implicit_invocation: true

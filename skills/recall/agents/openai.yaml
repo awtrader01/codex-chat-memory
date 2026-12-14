@@ -1,0 +1,7 @@
+interface:
+  display_name: "Recall chat"
+  short_description: "Read the latest block from chat-memory.md"
+  default_prompt: "Use $recall to read the latest block from chat-memory.md."
+
+policy:
+  allow_implicit_invocation: true
